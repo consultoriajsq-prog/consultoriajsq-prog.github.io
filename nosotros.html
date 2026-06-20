@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nosotros — Consultoria Johan Quintana</title>
+  <meta name="description" content="Cuatro años de experiencia en consultoría de gestión humana para el sector salud en el suroccidente colombiano. Conoce nuestra historia y clientes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <style>
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: clamp(2.5rem, 6vw, 5rem);
+      align-items: start;
+    }
+    @media (max-width: 760px) { .about-grid { grid-template-columns: 1fr; } }
+    .about-visual {
+      border-radius: 16px;
+      overflow: hidden;
+      background: var(--surface-alt);
+      aspect-ratio: 4/3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+    .about-visual__bg {
+      position: absolute; inset: 0;
+      background: linear-gradient(135deg, oklch(0.35 0.10 185), oklch(0.52 0.09 185));
+    }
+    .about-visual__mark {
+      position: relative;
+      z-index: 1;
+      font-size: clamp(4rem, 10vw, 7rem);
+      font-weight: 800;
+      color: oklch(1 0 0 / 0.12);
+      letter-spacing: -0.05em;
+      user-select: none;
+    }
+    .about-body { display: flex; flex-direction: column; gap: 1.25rem; }
+    .about-body p { color: var(--ink); }
+    .tech-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.5rem 1rem;
+      background: var(--primary-light);
+      border-radius: 100px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--primary);
+    }
+    .values-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+    }
+    .value-item {
+      padding: 1.75rem;
+      background: var(--bg);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+    .value-item__icon {
+      width: 40px; height: 40px;
+      border-radius: var(--radius-md);
+      background: var(--primary-light);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .value-item__icon svg { width: 20px; height: 20px; color: var(--primary); }
+    .value-item h4 { font-size: 1rem; font-weight: 700; }
+    .value-item p { font-size: 0.875rem; color: var(--muted); max-width: none; }
+  </style>
+</head>
+<body>
+
+<nav class="nav" id="nav" role="navigation" aria-label="Principal">
+  <div class="nav__inner">
+    <a href="index.html" class="nav__logo" aria-label="Inicio — Consultoria Johan Quintana">
+      <img src="https://drive.google.com/thumbnail?id=1CP7o55jvB5DwDblaCVjVOo7eXhhBPi7F&sz=w200"
+           alt="CYA" class="nav__logo-img" onerror="this.style.display='none'">
+      <span class="nav__logo-text">CYA</span>
+    </a>
+    <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links" id="navLinks" role="list">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="contacto.html" class="btn-nav">Contáctenos</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Ruta de navegación">
+      <a href="index.html">Inicio</a>
+      <span class="breadcrumb__sep" aria-hidden="true">→</span>
+      <span aria-current="page">Nosotros</span>
+    </nav>
+    <h1>Especialistas en<br>talento para la salud</h1>
+    <p class="lead">Cuatro años construyendo procesos que conectan a las organizaciones de salud con el personal que necesitan.</p>
+  </div>
+</header>
+
+<!-- SOBRE NOSOTROS -->
+<section class="section">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual reveal-left" aria-hidden="true">
+        <div class="about-visual__bg"></div>
+        <span class="about-visual__mark">CYA</span>
+      </div>
+      <div class="about-body">
+        <div class="reveal">
+          <span class="tech-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            Applicant Tracking System (ATS)
+          </span>
+        </div>
+        <h2 class="reveal delay-1">Quiénes somos</h2>
+        <p class="reveal delay-2">
+          Consultoria Johan Quintana es una firma de consultoría en gestión humana con cuatro años de experiencia enfocada en el sector salud del suroccidente colombiano. Operamos desde Cali, Valle del Cauca, con cobertura en los departamentos de Valle, Cauca y Nariño.
+        </p>
+        <p class="reveal delay-3">
+          Acompañamos a organizaciones en la vinculación y validación de su talento humano, integrando tecnología en cada etapa del proceso. Utilizamos un <strong>Applicant Tracking System (ATS)</strong> propio que permite el seguimiento estructurado de aplicantes, reduciendo tiempos y mejorando la trazabilidad.
+        </p>
+        <p class="reveal delay-4">
+          No somos una agencia de empleo masiva. Somos un equipo especializado que entiende las particularidades del sector salud: los perfiles, los requisitos normativos y la importancia de contratar con certeza.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALORES / PRINCIPIOS -->
+<section class="section section--alt" aria-labelledby="valores-heading">
+  <div class="container">
+    <header class="section-header reveal">
+      <h2 id="valores-heading">Cómo trabajamos</h2>
+      <p class="lead">Tres principios guían cada proceso que gestionamos.</p>
+    </header>
+    <div class="values-list" data-stagger>
+      <div class="value-item">
+        <div class="value-item__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        </div>
+        <h4>Rigor en la verificación</h4>
+        <p>Cada candidato pasa por un proceso documentado. No presentamos personas sin haberlas evaluado a fondo.</p>
+      </div>
+      <div class="value-item">
+        <div class="value-item__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12" aria-hidden="true"/></svg>
+        </div>
+        <h4>Tecnología que agiliza</h4>
+        <p>Nuestro ATS reduce tiempos de respuesta y da visibilidad completa del pipeline sin sacrificar profundidad.</p>
+      </div>
+      <div class="value-item">
+        <div class="value-item__icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+        </div>
+        <h4>Especialización en salud</h4>
+        <p>Conocemos los perfiles, la normativa y los entornos del sector salud. Eso marca la diferencia en cada proceso.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENTES -->
+<section class="section" aria-labelledby="clientes-heading">
+  <div class="container">
+    <header class="section-header reveal">
+      <h2 id="clientes-heading">Clientes que han confiado en nosotros</h2>
+      <p class="lead">Desde organizaciones de salud hasta eventos deportivos de talla mundial.</p>
+    </header>
+    <div class="clients-grid" data-stagger>
+      <div class="client-item">
+        <span class="client-item__name">Corazón y Aorta</span>
+        <span class="client-item__context">Organización de salud cardiovascular</span>
+      </div>
+      <div class="client-item">
+        <span class="client-item__name">I Juegos Panamericanos Junior</span>
+        <span class="client-item__context">Cali Valle · 2021</span>
+      </div>
+      <div class="client-item">
+        <span class="client-item__name">Mundial de Atletismo Sub-20</span>
+        <span class="client-item__context">Cali · 2022</span>
+      </div>
+      <div class="client-item">
+        <span class="client-item__name">E y M Desarrollo Corporativo</span>
+        <span class="client-item__context">Consultoría organizacional</span>
+      </div>
+      <div class="client-item">
+        <span class="client-item__name">Contrataciones Seguras</span>
+        <span class="client-item__context">Servicios de verificación</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COBERTURA -->
+<section class="section section--alt2" aria-labelledby="cobertura-heading">
+  <div class="container">
+    <header class="section-header reveal">
+      <h2 id="cobertura-heading">Cobertura geográfica</h2>
+      <p class="lead">Sede en Cali, Valle del Cauca. Operación en todo el suroccidente colombiano.</p>
+    </header>
+    <div class="coverage-grid">
+      <div class="coverage-dept reveal delay-1">
+        <h3 class="coverage-dept__name">Valle del Cauca</h3>
+        <p class="coverage-dept__muns">Cali · Palmira · Buenaventura · Tuluá · Buga · Cartago · Yumbo · Jamundí · Florida · Candelaria · Pradera · Ginebra · El Cerrito · Guacarí · Sevilla · Caicedonia · La Unión · Roldanillo · Zarzal · Toro · La Victoria · Obando · Ansermanuevo · El Águila · El Cairo · Versalles · El Dovio · Bolívar · Trujillo · Riofrío · Dagua · La Cumbre · Vijes · Yotoco · Calima · Restrepo · San Pedro · Bugalagrande · Andalucía · Alcalá · Ulloa · Argelia</p>
+      </div>
+      <div class="coverage-dept reveal delay-2">
+        <h3 class="coverage-dept__name">Cauca</h3>
+        <p class="coverage-dept__muns">Popayán · Santander de Quilichao · Puerto Tejada · Miranda · Corinto · Caloto · Guachené · Padilla · Buenos Aires · Suárez · Cajibío · Piendamó · El Tambo · Timbío · Morales · Bolívar · Patía · La Vega · Mercaderes · Almaguer · La Sierra · Rosas · San Sebastián · Sotará · Puracé · Silvia · Jambaló · Toribío · Páez · Inzá · Totoró · Caldono · Balboa · Florencia · Argelia · López de Micay · Timbiquí · Guapi · Piamonte · Santa Rosa · Villa Rica</p>
+      </div>
+      <div class="coverage-dept reveal delay-3">
+        <h3 class="coverage-dept__name">Nariño</h3>
+        <p class="coverage-dept__muns">Pasto · Tumaco · Ipiales · Túquerres · Samaniego · La Unión · Barbacoas · Olaya Herrera · El Charco · Ricaurte · Cumbal · Guachucal · Cuaspud · Pupiales · Potosí · Aldana · Córdoba · Funes · Tangua · Chachagüí · La Florida · Sandoná · Consacá · Ancuyá · Linares · Imués · Guaitarilla · Nariño · Ospina · Buesaco · San Bernardo · La Cruz · San Pablo · Colón · Albán · El Tablón de Gómez · Belén · Arboleda · La Llanada · Los Andes · Leiva · El Rosario · Policarpa · Cumbitara · Magüí · Roberto Payán · Francisco Pizarro · Mosquera · Taminango · La Tola · El Peñol · Santa Bárbara · Santacruz · Mallama · Providencia · Iles · Gualmatán · El Tambo · Sapuyes · Yacuanquer · Puerres · Contadero · San Lorenzo · San Pedro de Cartago</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <img src="https://drive.google.com/thumbnail?id=1CP7o55jvB5DwDblaCVjVOo7eXhhBPi7F&sz=w200"
+             alt="Consultoria Johan Quintana" class="footer__logo-img" onerror="this.style.display='none'">
+        <span class="footer__brand-name">Consultoria Johan Quintana</span>
+        <span class="footer__tagline">Conectamos el talento con la salud</span>
+      </div>
+      <div class="footer__col">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Contacto</h4>
+        <div class="footer__contact">
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            <span>consultoriajsq@gmail.com</span>
+          </div>
+          <div class="footer__contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            <span>301 218 0405</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="footer__copy">&copy; 2024 Consultoria Johan Quintana. Todos los derechos reservados.</p>
+      <nav class="footer__legal" aria-label="Legal">
+        <a href="privacidad.html">Política de privacidad</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>
